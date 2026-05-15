@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills"
+  },
+  "hero": {
+    "greeting": "Hello!",
+    "name": "Lee Doha",
+    "role": "Baby / Walking",
+    "bio": "15-month-old, loves bananas"
+  },
+  "techStack": {
+    "sectionTitle": "Tech Stack",
+    "categories": {
+      "core": "Core",
+      "state": "State Management",
+      "routing": "Routing",
+      "i18n": "Internationalization"
+    }
+  },
+  "footer": {
+    "tagline": "Portfolio of a banana-loving baby 🍌"
+  },
+  "language": {
+    "switchTo": "한국어"
+  }
+}

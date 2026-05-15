@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "홈",
+    "about": "소개",
+    "skills": "스킬"
+  },
+  "hero": {
+    "greeting": "안녕하세요!",
+    "name": "이도하",
+    "role": "아기 / 걸어다니기",
+    "bio": "1년 3개월 아이, 바나나를 좋아함"
+  },
+  "techStack": {
+    "sectionTitle": "사용 기술",
+    "categories": {
+      "core": "핵심 기술",
+      "state": "상태 관리",
+      "routing": "라우팅",
+      "i18n": "국제화"
+    }
+  },
+  "footer": {
+    "tagline": "바나나를 사랑하는 아기의 포트폴리오 🍌"
+  },
+  "language": {
+    "switchTo": "English"
+  }
+}
